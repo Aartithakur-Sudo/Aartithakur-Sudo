@@ -1,6 +1,8 @@
+[![Aarti Thakur. I set up programmatic ads and train ad teams.](github-banner.jpg)](https://aartithakur.pages.dev)
+
 ## Hi, I'm Aarti 👋
 
-Programmatic Campaign Manager in Bengaluru. I've worked every stage of a campaign, from media plan and IO to setup, QA, pacing, reporting and billing, on The Trade Desk, Amazon DSP, Xandr and CM360.
+Programmatic ad operations and AdTech training, based in Bengaluru. I've worked every stage of a campaign, from media plan and IO to setup, QA, pacing, reporting and billing, on The Trade Desk, Amazon DSP, Xandr and CM360.
 
 I build small tools that take the repetitive checking off the team's plate, so people can spend their time on the decisions.
 
